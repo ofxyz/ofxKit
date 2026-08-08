@@ -1,0 +1,31 @@
+{
+  "audioBufferSize": 512,
+  "audioInputDevice": "",
+  "audioOutputDevice": "",
+  "audioSampleRate": 44100,
+  "backgroundAuto": true,
+  "bgA": 255,
+  "bgB": 24,
+  "bgG": 18,
+  "bgR": 18,
+  "circleRes": 22,
+  "currentWorkspace": "",
+  "depthTest": false,
+  "hideAllUI": true,
+  "includeChromeInExports": false,
+  "lineWidth": 1.0,
+  "logLevel": 1,
+  "numberFieldDigits": 6,
+  "rulerScale": 1.0,
+  "rulerUnit": 0,
+  "smoothLighting": true,
+  "targetFps": 60,
+  "vsync": true,
+  "windowVisibility": {
+    "ofxkit.example_progressbars.test_loaders": true,
+    "ofxkit.window.ofkprogress": false,
+    "ofxkit.window.preferences": false,
+    "ofxkit.window.toolbar": false
+  },
+  "workspaces": []
+}

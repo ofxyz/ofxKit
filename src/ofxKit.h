@@ -1,0 +1,75 @@
+#pragma once
+
+// ============================================================================
+// ofxKit — ofKitty runtime
+// ============================================================================
+// ofKitty project templates include this from ofApp.h. In main.cpp, create the
+// app shared_ptr, call ofkitty::Runtime::attach(window, app), then pass the app
+// to ofRunApp(window, std::move(app)).
+//
+// Press Cmd-E at runtime to toggle the Edit-mode inspector overlay.
+// Undo/redo: runtime().undoStack() — see docs/undo.md.
+// ============================================================================
+
+#include "ofAppRunner.h"
+#include "OfDataPath.h"
+#include "Runtime.h"
+#include "ViewWindow.h"
+#include "ShortcutManager.h"
+#include "UndoStack.h"
+#include "ProgressWindow.h"
+
+// Expose the full ofxEnTTKit component library (ecs:: types, ofxNode, …)
+// so that any file that does #include "ofxKit.h" can use ECS components
+// directly without needing a separate #include "ofxEnTTKit_all.h".
+#include "ofxEnTTKit_all.h"
+
+// GuiEventHelper registers event filters at OF_EVENT_ORDER_BEFORE_APP that
+// block OF mouse/keyboard events from reaching the app when ImGui has claimed
+// them (WantCaptureMouse / WantCaptureKeyboard).  Without this, the camera
+// and other OF input handlers fight with ImGui for every drag and click.
+#include "GuiEventHelper.h"
+
+// Generic named-layer stack + ImGui panel widget
+#include "LayerStack.h"
+
+// ECS layer draw pass (ecs::createLayer / addToLayer live in layer_helpers.h)
+#include "LayerDraw.h"
+#include "layer_undo.h"
+
+// ECS-based layer panel — works with any registry tagged with ecs::layer_component
+#include "panels/LayersPanel.h"
+
+// Generic resource browser panel (images, SVGs, G-code snippets)
+#include "panels/ResourcesPanel.h"
+
+// Generic drag-and-drop reorder / reparent helper (3-zone: Before / Into / After)
+#include "ReorderDragDrop.h"
+
+// Re-orderable step chains (effects, pipeline, SendFx, …)
+#include "ChainEditor.h"
+
+// ECS system for 2D bounding-box transform handles (requires ImGui + ofxEnTTKit)
+#include "TransformHandle2DSystem.h"
+
+// Pan/zoom coordinate state usable in both ImGui viewports and OF main scene
+#include "View2DState.h"
+#include "View2DMouseAdapter.h"
+#include "View2DInput.h"
+
+// Toolbar group constants + generic Select tool registration
+#include "ToolbarGroups.h"
+#include "RulerToolbar.h"
+#include "RulerUtil.h"
+
+// Named preset combo + save-as (paper size, machine envelope, …)
+#include "PresetPicker.h"
+
+// Sub-element (point) selection + numeric inspector
+#include "SubSelection.h"
+#include "PointInspector.h"
+
+// Paint (colour / gradient) is part of the core stack: ecs paint components in
+// ofxEnTTKit; ImGui editors auto-register in ofxEnTTInspector. Graphics2DRender
+// resolves fill_component / stroke_component via paint_resolver.
+#include "OfKittyDrawCapture.h"

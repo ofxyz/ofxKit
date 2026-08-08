@@ -1,0 +1,9 @@
+ofxAssimpModelLoader
+ofxEnTT
+ofxEnTTKit
+ofxImGui
+ofxImGuiFileDialog
+ofxImGuiStyle
+ofxImGuizmo
+ofxEnTTInspector
+ofxKit

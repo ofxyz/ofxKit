@@ -1,0 +1,12 @@
+ofxEnTT
+ofxAssimpModelLoader
+ofxEnTTKit
+ofxImGui
+ofxImGuiStyle
+ofxSwatches
+ofxImGuiTextEdit
+ofxImGuiFileDialog
+ofxMagicEnum
+ofxEnTTInspector
+ofxImGuizmo
+ofxKit

@@ -1,0 +1,18 @@
+# Inherits openFrameworks repo defaults (../../.editorconfig).
+# ofxKit C/C++ matches core OF: tabs, width 4.
+root = false
+
+[*.{h,hpp,c,cc,cpp,inl}]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.md]
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[*.json]
+indent_style = space
+indent_size = 2
