@@ -116,3 +116,17 @@ Desktop.ini
 *.dll
 example_ui/icon.rc
 example_ui/addons.make
+
+.vs/
+
+**/obj/
+
+dll/
+
+*.exe
+
+*.lib
+
+*.exp
+
+addons.lnk
